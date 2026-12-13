@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gestion Pro – Syndic de copropriété</title>
+<meta name="claude:search" content="Site de présentation du cabinet de syndic Gestion Pro (Pontoise). Sections numérotées : rôle du syndic, chiffres clés, équipe, points forts, disponibilité, honoraires, questions-réponses. Style sombre et doré, onglets interactifs.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#EEF2F4;--surf:#fff;--ink:#12302F;--mut:#4d6665;--acc:#0F5A57;--gold:#E3A21A;--line:#cfdadb;--dk:#0c1f1f;--dk2:#12302F;--dki:#EEF2F4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1818;--surf:#132626;--ink:#e6eeee;--mut:#9bb3b2;--acc:#5CC4BE;--line:#27403f}}
+:root[data-theme="dark"]{--bg:#0c1818;--surf:#132626;--ink:#e6eeee;--mut:#9bb3b2;--acc:#5CC4BE;--line:#27403f}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 'IBM Plex Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:1040px;margin:0 auto}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--dk);color:var(--dki);display:flex;gap:2px;align-items:center;padding:10px 20px;overflow-x:auto}
+nav b{font:800 17px 'Bricolage Grotesque',sans-serif;color:var(--gold);margin-right:auto;padding-right:16px;letter-spacing:.05em}
+nav a{color:inherit;text-decoration:none;padding:6px 12px;border-radius:99px;font-size:15px;white-space:nowrap}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.14);outline:2px solid var(--gold)}
+.hero{background:radial-gradient(circle at 75% 30%,#1c4a46,var(--dk) 60%);color:var(--dki);padding:56px 20px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+.eyebrow{font-size:13px;letter-spacing:.22em;color:var(--gold);font-weight:500}
+.hero h1{font-size:clamp(52px,10vw,104px);font-weight:800;letter-spacing:-.03em;margin:10px 0 6px}
+.hero .sub{font:500 clamp(18px,2.4vw,24px) 'Bricolage Grotesque',sans-serif;opacity:.9;margin:0 0 18px}
+.hero p{max-width:48ch;opacity:.85;margin:0 0 20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid rgba(227,162,26,.6);color:var(--gold);padding:4px 14px;border-radius:99px;font-size:14px}
+.stats{background:var(--dk2);color:var(--dki);padding:26px 20px}
+.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;text-align:center}
+.stats b{display:block;font:800 clamp(34px,5vw,48px)/1 'Bricolage Grotesque',sans-serif;color:var(--gold)}
+.stats span{font-size:14px;opacity:.8}
+section{padding:68px 20px}
+section:nth-of-type(even){background:var(--surf)}
+.num{font:800 15px 'Bricolage Grotesque',sans-serif;color:var(--gold);letter-spacing:.2em;display:block;margin-bottom:6px}
+h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;margin-bottom:10px}
+.lead{color:var(--mut);max-width:64ch;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--gold);padding:20px;border-radius:8px}
+section:nth-of-type(odd) .card{background:var(--surf)}
+.card i{font:800 13px 'Bricolage Grotesque',sans-serif;color:var(--gold);font-style:normal;letter-spacing:.15em}
+.card h3{font-size:21px;margin:4px 0 6px}.card p{margin:0;color:var(--mut);font-size:16px}
+.bars{display:grid;gap:14px;margin-bottom:18px}
+.bar label{display:flex;justify-content:space-between;font-weight:500;margin-bottom:4px}
+.bar div{height:12px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar div span{display:block;height:100%;background:linear-gradient(90deg,#B87408,#FFD772);border-radius:99px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.kv{width:100%;border-collapse:collapse;font-size:16px}
+.kv th,.kv td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}.kv th{font-weight:500;color:var(--mut);width:44%}
+.scroll{overflow-x:auto}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tabs button{font:500 15px 'IBM Plex Sans',sans-serif;background:transparent;color:var(--ink);border:1px solid var(--line);padding:8px 16px;border-radius:99px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--gold);color:#12302F;border-color:var(--gold);font-weight:500}
+.tabs button:focus-visible{outline:2px solid var(--acc)}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:20px 24px;min-height:150px}
+section:nth-of-type(odd) .panel{background:var(--surf)}
+.slot{display:inline-block;padding:6px 16px;border-radius:6px;margin:4px 8px 4px 0;font-weight:500}
+.yes{background:rgba(15,90,87,.15);color:var(--acc)}.not{background:rgba(192,69,47,.15);color:#c0452f}
+.price{background:var(--dk2);color:var(--dki);border-radius:10px;padding:26px;margin-bottom:18px}
+.price .n{font:800 clamp(46px,8vw,72px)/1 'Bricolage Grotesque',sans-serif;color:var(--gold)}
+details{border:1px solid var(--line);border-radius:8px;margin-bottom:10px;background:var(--bg)}
+section:nth-of-type(odd) details{background:var(--surf)}
+summary{padding:14px 18px;cursor:pointer;font:700 18px 'Bricolage Grotesque',sans-serif}
+details p{margin:0;padding:0 18px 16px;color:var(--mut)}
+.end{background:var(--dk)!important;color:var(--dki)}
+.end li{margin:8px 0}
+blockquote{margin:32px 0 0;padding-left:20px;border-left:4px solid var(--gold);font:500 clamp(20px,3vw,28px)/1.3 'Bricolage Grotesque',sans-serif}
+blockquote small{display:block;font:400 15px 'IBM Plex Sans',sans-serif;opacity:.7;margin-top:8px}
+footer{padding:22px;text-align:center;font-size:14px;color:var(--mut)}
+@media(max-width:760px){.hero .wrap,.two{grid-template-columns:1fr}nav b{display:none}}
+nav{background:rgba(12,31,31,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(227,162,26,.25)}
+.prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#B87408,#FFD772);z-index:10}
+.hero{position:relative;overflow:hidden;padding-bottom:150px}
+.hero .wrap{position:relative;z-index:1}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:120px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cg fill='%2312302F'%3E%3Crect x='0' y='60' width='70' height='60'/%3E%3Crect x='80' y='30' width='60' height='90'/%3E%3Crect x='150' y='70' width='90' height='50'/%3E%3Crect x='250' y='20' width='70' height='100'/%3E%3Crect x='330' y='55' width='80' height='65'/%3E%3Crect x='420' y='35' width='60' height='85'/%3E%3Crect x='490' y='75' width='100' height='45'/%3E%3Crect x='600' y='10' width='70' height='110'/%3E%3Crect x='680' y='50' width='90' height='70'/%3E%3Crect x='780' y='30' width='60' height='90'/%3E%3Crect x='850' y='65' width='100' height='55'/%3E%3Crect x='960' y='25' width='70' height='95'/%3E%3Crect x='1040' y='55' width='80' height='65'/%3E%3Crect x='1130' y='40' width='70' height='80'/%3E%3C/g%3E%3Cg fill='%23E3A21A' fill-opacity='.85'%3E%3Crect x='95' y='45' width='8' height='8'/%3E%3Crect x='115' y='62' width='8' height='8'/%3E%3Crect x='265' y='36' width='8' height='8'/%3E%3Crect x='285' y='58' width='8' height='8'/%3E%3Crect x='435' y='52' width='8' height='8'/%3E%3Crect x='615' y='26' width='8' height='8'/%3E%3Crect x='635' y='48' width='8' height='8'/%3E%3Crect x='795' y='46' width='8' height='8'/%3E%3Crect x='975' y='42' width='8' height='8'/%3E%3Crect x='1145' y='58' width='8' height='8'/%3E%3C/g%3E%3C/svg%3E") center/100% 100% no-repeat;z-index:1;pointer-events:none}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;animation:flo 14s ease-in-out infinite alternate}
+.o1{width:380px;height:380px;background:#E3A21A;opacity:.2;top:-120px;right:6%}
+.o2{width:440px;height:440px;background:#2aa39b;opacity:.26;left:-120px;bottom:20px;animation-delay:-6s}
+.gbg{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:52px 52px;-webkit-mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 75%)}
+@keyframes flo{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(50px,35px,0) scale(1.12)}}
+.hero h1{background:linear-gradient(180deg,#fff 20%,#a9d3cf);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats{border-top:1px solid rgba(227,162,26,.5)}
+section{position:relative;overflow:hidden}
+section::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 100% 0,rgba(227,162,26,.14),transparent 38%),radial-gradient(circle at 0 100%,rgba(42,163,155,.14),transparent 38%),radial-gradient(rgba(127,160,158,.22) 1px,transparent 1.5px) 0 0/26px 26px}
+section>.wrap{position:relative}
+.num::after{content:"";display:inline-block;width:56px;height:1px;background:var(--gold);vertical-align:middle;margin-left:12px}
+h2::after{content:"";display:block;width:60px;height:4px;border-radius:4px;background:linear-gradient(90deg,#B87408,#FFD772);margin-top:14px}
+.card,.panel,details,.price{box-shadow:0 8px 28px -14px rgba(10,30,30,.35)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease,box-shadow .3s ease}
+.rv.in{opacity:1;transform:none}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px -12px rgba(227,162,26,.45)}
+.price{background:linear-gradient(135deg,#12302F,#0c1f1f);border:1px solid rgba(227,162,26,.45)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.orb{animation:none}.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><b>GESTION PRO</b><a href="#role">Rôle</a><a href="#cabinet">Cabinet</a><a href="#equipe">Équipe</a><a href="#forts">Points forts</a><a href="#dispo">Disponibilité</a><a href="#honoraires">Honoraires</a><a href="#faq">Questions</a></nav>
+
+<header class="hero"><div class="orb o1"></div><div class="orb o2"></div><div class="gbg"></div><div class="wrap">
+<div><div class="eyebrow">SYNDIC DE COPROPRIÉTÉ · PONTOISE</div>
+<h1>GESTION PRO</h1>
+<p class="sub">Le syndic des grandes copropriétés.</p>
+<p>Depuis 1989, le cabinet gère des résidences d’une centaine de lots, avec une équipe expérimentée et un gestionnaire joignable.</p>
+<div class="chips"><span>Copropriété</span><span>Depuis 1989</span><span>Val d’Oise</span><span>Seine-Saint-Denis</span></div></div>
+<svg role="img" aria-label="Logo Gestion Pro" viewBox="0 0 300 350" style="width:100%;max-width:240px;justify-self:center;overflow:visible"><defs><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD772"/><stop offset=".55" stop-color="#E3A21A"/><stop offset="1" stop-color="#B87408"/></linearGradient><linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD772"/><stop offset=".5" stop-color="#E3A21A"/><stop offset="1" stop-color="#FFD772"/></linearGradient><radialGradient id="gh" cx=".3" cy=".22" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient><filter id="gg" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="0" stdDeviation="9" flood-color="#E3A21A" flood-opacity=".5"/></filter></defs><circle cx="150" cy="150" r="140" fill="none" stroke="url(#gt)" stroke-width="2"/><circle cx="150" cy="150" r="126" fill="none" stroke="#E3A21A" stroke-opacity=".7" stroke-width="6" stroke-dasharray="2 9.9"/><circle cx="150" cy="150" r="104" fill="url(#gd)" filter="url(#gg)"/><circle cx="150" cy="150" r="104" fill="url(#gh)"/><circle cx="150" cy="150" r="92" fill="none" stroke="#12302F" stroke-opacity=".35" stroke-width="1.5"/><circle cx="150" cy="150" r="58" fill="none" stroke="#12302F" stroke-width="16" stroke-linecap="round" stroke-dasharray="272 93" transform="rotate(32 150 150)"/><g fill="#12302F"><rect x="124" y="148" width="14" height="30" rx="1"/><rect x="142" y="120" width="14" height="58" rx="1"/><rect x="160" y="136" width="14" height="42" rx="1"/></g><text x="150" y="292" text-anchor="middle" font-size="28" font-weight="800" fill="url(#gt)" letter-spacing="4" font-family="'Bricolage Grotesque',system-ui,sans-serif">GESTION PRO</text><path d="M20 326h56M224 326h56" stroke="#E3A21A" stroke-width="1.5"/><text x="150" y="331" text-anchor="middle" font-size="13" fill="#EEF2F4" letter-spacing="4" font-family="'IBM Plex Sans',system-ui,sans-serif">DEPUIS 1989</text></svg>
+</div></header>
+
+<div class="stats"><div class="wrap">
+<div><b>1989</b><span>année de création</span></div><div><b>35</b><span>copropriétés gérées</span></div><div><b>2 354</b><span>lots principaux</span></div><div><b>12 ans</b><span>d’expérience moyenne</span></div>
+</div></div>
+
+<section id="role"><div class="wrap"><span class="num">01</span>
+<h2>Le rôle d’un syndic</h2>
+<p class="lead">Le syndic est le mandataire du syndicat des copropriétaires. Il agit au nom de tous, sous le contrôle du conseil syndical et de l’assemblée générale (loi du 10 juillet 1965).</p>
+<div class="grid">
+<div class="card"><i>A</i><h3>Administrer</h3><p>Il gère l’immeuble au quotidien, conserve les parties communes et fait respecter le règlement de copropriété.</p></div>
+<div class="card"><i>B</i><h3>Exécuter les décisions</h3><p>Il convoque l’assemblée générale, rédige le procès-verbal et met en œuvre les votes.</p></div>
+<div class="card"><i>C</i><h3>Tenir les comptes</h3><p>Il prépare le budget, appelle les charges et rend compte de la comptabilité du syndicat.</p></div>
+<div class="card"><i>D</i><h3>Entretenir et faire les travaux</h3><p>Il fait réaliser l’entretien, souscrit les contrats et suit les travaux votés.</p></div>
+</div>
+<p class="lead" style="margin:24px 0 0">Depuis la loi ALUR, le contrat de syndic suit un contrat-type imposé (décret du 26 mars 2015) : les honoraires sont comparables d’un cabinet à l’autre.</p>
+</div></section>
+
+<section id="cabinet"><div class="wrap"><span class="num">02</span>
+<h2>Le cabinet</h2>
+<p class="lead">Spécialisé dans la copropriété de taille importante, souvent située dans des secteurs sensibles du Val d’Oise et de la Seine-Saint-Denis.</p>
+<div class="two">
+<div><h3 style="margin-bottom:14px">Répartition de l’activité</h3>
+<div class="bars">
+<div class="bar"><label><span>Gestion de copropriété</span><span>80 %</span></label><div><span style="width:80%"></span></div></div>
+<div class="bar"><label><span>Gestion locative</span><span>10 %</span></label><div><span style="width:10%"></span></div></div>
+<div class="bar"><label><span>Transaction</span><span>10 %</span></label><div><span style="width:10%"></span></div></div>
+</div></div>
+<div class="scroll"><table class="kv">
+<tr><th>Siège social</th><td>Pontoise</td></tr>
+<tr><th>Capital social</th><td>10 000 €</td></tr>
+<tr><th>Trajet copropriété / syndic</th><td>25 minutes</td></tr>
+<tr><th>Carte professionnelle</th><td>Vérifiée le 7 mars 2021 : <b class="yes" style="background:none">conforme</b></td></tr>
+<tr><th>Garantie financière</th><td>3 310 000 €</td></tr>
+</table></div></div>
+</div></section>
+
+<section id="equipe"><div class="wrap"><span class="num">03</span>
+<h2>L’équipe</h2>
+<p class="lead">Quatre personnes, un interlocuteur qui connaît bien chaque résidence.</p>
+<div class="two">
+<div><div class="bars">
+<div class="bar"><label><span>Gestionnaires</span><span>2</span></label><div><span style="width:50%"></span></div></div>
+<div class="bar"><label><span>Comptable</span><span>1</span></label><div><span style="width:25%"></span></div></div>
+<div class="bar"><label><span>Assistant</span><span>1</span></label><div><span style="width:25%"></span></div></div></div>
+<p style="color:var(--mut);margin:0">Le dirigeant est diplômé d’une maîtrise en droit public et d’une licence en administration de biens. Le gestionnaire vient du ministère de la Santé et s’est reconverti en 2008 dans le cabinet.</p></div>
+<div class="scroll"><table class="kv">
+<tr><th>Expérience moyenne</th><td>12 ans</td></tr>
+<tr><th>Ancienneté moyenne</th><td>8 ans</td></tr>
+<tr><th>Copropriétés par gestionnaire</th><td>15</td></tr>
+<tr><th>Lots par gestionnaire</th><td>1 223</td></tr>
+<tr><th>Employés d’immeuble gérés</th><td>7 (paie : Persoteam)</td></tr>
+</table></div></div>
+</div></section>
+
+<section id="forts"><div class="wrap"><span class="num">04</span>
+<h2>Nos points forts</h2>
+<p class="lead">Ce que Gestion Pro apporte concrètement à une résidence de grande taille.</p>
+<div class="grid">
+<div class="card"><i>01</i><h3>Une vraie expérience</h3><p>12 ans d’expérience moyenne par gestionnaire, dont 8 ans dans le cabinet.</p></div>
+<div class="card"><i>02</i><h3>Des portefeuilles raisonnables</h3><p>15 copropriétés par gestionnaire : du temps pour chaque résidence.</p></div>
+<div class="card"><i>03</i><h3>Spécialiste de la copropriété</h3><p>80 % de l’activité, avec une habitude des résidences d’une centaine de lots.</p></div>
+<div class="card"><i>04</i><h3>Joignable facilement</h3><p>Ligne directe, portable du gestionnaire et courriel pour le conseil syndical.</p></div>
+<div class="card"><i>05</i><h3>Contentieux dédié</h3><p>Un service dédié suit les impayés, jusqu’au dossier transmis à l’avocat.</p></div>
+<div class="card"><i>06</i><h3>Travaux suivis</h3><p>Le suivi des travaux est réalisé par le cabinet. Le hors budget passe par un vote dédié.</p></div>
+</div></div></section>
+
+<section id="dispo"><div class="wrap"><span class="num">05</span>
+<h2>Disponibilité et extranet</h2>
+<p class="lead">Choisis un jour pour voir l’accueil physique et téléphonique.</p>
+<div class="tabs" id="days" role="group" aria-label="Jour"></div>
+<div class="panel" id="dayout" aria-live="polite"></div>
+<div class="two" style="margin-top:28px">
+<div class="card"><i>EXTRANET</i><h3>Accessible à tous</h3><p>Règlement de copropriété, diagnostics, carnet d’entretien, PV d’AG, documents de convocation, contrats, décomptes individuels.</p></div>
+<div class="card"><i>EXTRANET</i><h3>Non disponible en ligne</h3><p>Relevé général des dépenses, devis, factures, relevés bancaires.</p></div>
+</div></div></section>
+
+<section id="honoraires"><div class="wrap"><span class="num">06</span>
+<h2>Les honoraires</h2>
+<p class="lead">Un forfait annuel, puis des prestations facturées seulement si elles sont demandées.</p>
+<div class="price"><div class="n">25 000 €</div><div style="opacity:.8;margin-top:6px">par an, TTC. Soit environ 208 € par lot principal.</div>
+<p style="margin:14px 0 0;font-size:15px;opacity:.85">Le forfait comprend : présence à l’assemblée générale, visites, présence aux conseils syndicaux, présence à l’AG supplémentaire.</p></div>
+<div class="tabs" id="tabs" role="group" aria-label="Type de prestation"></div>
+<div class="panel" id="tabout" aria-live="polite"></div>
+</div></section>
+
+<section id="faq"><div class="wrap"><span class="num">07</span>
+<h2>Vos questions</h2>
+<p class="lead">Les objections les plus fréquentes, et nos réponses.</p>
+<details><summary>La garantie financière est la plus faible, pourquoi ?</summary><p>Elle est proportionnée au nombre de copropriétés gérées (35). Depuis la loi ALUR, l’argent de chaque copropriété est placé sur un compte séparé, au nom du syndicat.</p></details>
+<details><summary>Pourquoi 25 000 € et pas moins ?</summary><p>Le forfait finance un gestionnaire plus expérimenté et moins chargé, et il inclut déjà l’AG, les visites et les conseils syndicaux.</p></details>
+<details><summary>Il n’y a pas de responsable technique ?</summary><p>Le suivi des travaux est réalisé par le cabinet. Pour un chantier important, l’assemblée générale peut voter l’appui d’un maître d’œuvre.</p></details>
+<details><summary>L’accueil est fermé l’après-midi ?</summary><p>L’accueil est assuré le matin, et le mardi toute la journée. Le conseil syndical garde une ligne directe, le portable du gestionnaire et un courriel.</p></details>
+<details><summary>Pourquoi devis et factures ne sont pas en ligne ?</summary><p>Ce sont des pièces sensibles. L’extranet donne à tous les documents utiles au quotidien, et les pièces justificatives se consultent avant l’AG.</p></details>
+</div></section>
+
+<section id="fin" class="end"><div class="wrap"><span class="num">08</span>
+<h2>À retenir</h2>
+<ul>
+<li>Un cabinet installé depuis 1989, spécialisé dans les grandes copropriétés.</li>
+<li>Des gestionnaires expérimentés, avec des portefeuilles à taille humaine.</li>
+<li>Un conseil syndical joignable directement, un contentieux géré en interne.</li>
+<li>Des honoraires clairs : 25 000 € TTC par an, et des prestations au tarif affiché.</li>
+</ul>
+<blockquote>Une grande copropriété mérite un syndic qui prend le temps.<small>Gestion Pro, syndic de copropriété</small></blockquote>
+</div></section>
+<footer>Gestion Pro · Syndic de copropriété · Pontoise</footer>
+
+<script>
+(function(){
+var days=[["Lundi",1,0],["Mardi",1,1],["Mercredi",1,0],["Jeudi",1,0],["Vendredi",1,0],["Samedi",0,0]];
+var dEl=document.getElementById('days'),dOut=document.getElementById('dayout');
+function slot(l,ok){return '<span class="slot '+(ok?'yes':'not')+'">'+l+' : '+(ok?'ouvert':'fermé')+'</span>'}
+function showDay(i){
+ [].forEach.call(dEl.children,function(b,j){b.setAttribute('aria-pressed',j===i)});
+ var d=days[i];
+ dOut.innerHTML='<h3 style="margin-bottom:10px">'+d[0]+'</h3><p style="margin:0 0 4px;color:var(--mut)">Accueil physique</p>'+slot('Matin',d[1])+slot('Après-midi',d[2])+'<p style="margin:14px 0 4px;color:var(--mut)">Accueil téléphonique</p>'+slot('Matin',d[1])+slot('Après-midi',d[2]);
+}
+days.forEach(function(d,i){var b=document.createElement('button');b.textContent=d[0];b.onclick=function(){showDay(i)};dEl.appendChild(b)});
+showDay(0);
+var tabs={"Tarif horaire":[["Heure ouvrable","150 € / h"],["Heure non ouvrable (dès 17h00)","240 € / h"]],
+"Prestations":[["AG supplémentaire","Au coût horaire"],["Réunion supplémentaire du conseil syndical","Au coût horaire"],["Visite supplémentaire","Au coût horaire"],["Règlement de copropriété (création ou modification)","Au coût horaire"],["Publication de l’état descriptif","Au coût horaire"]],
+"Recouvrement":[["Mise en demeure par LRAR","60 €"],["Relance après mise en demeure","40 €"],["Injonction de payer","Au coût horaire"],["Constitution du dossier justice","220 €"],["Suivi du dossier transmis à l’avocat","600 € / an"]]};
+var tEl=document.getElementById('tabs'),tOut=document.getElementById('tabout'),keys=Object.keys(tabs);
+function showTab(k){
+ [].forEach.call(tEl.children,function(b){b.setAttribute('aria-pressed',b.textContent===k)});
+ tOut.innerHTML='<table class="kv">'+tabs[k].map(function(r){return '<tr><th style="width:64%">'+r[0]+'</th><td><b>'+r[1]+'</b></td></tr>'}).join('')+'</table>';
+}
+keys.forEach(function(k){var b=document.createElement('button');b.textContent=k;b.onclick=function(){showTab(k)};tEl.appendChild(b)});
+showTab(keys[0]);
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+var els=document.querySelectorAll('.card,.panel,.price,details,.bar,.stats div,blockquote,.tabs');
+if('IntersectionObserver' in window&&!rm){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(function(){t.style.transitionDelay='0ms'},900)}})},{threshold:.12});
+els.forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)})}
+var p=document.createElement('div');p.className='prog';document.body.appendChild(p);
+function sc(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;p.style.width=(m>0?h.scrollTop/m*100:0)+'%'}
+addEventListener('scroll',sc,{passive:true});sc();
+})();
+</script>
+</body>
+</html>
